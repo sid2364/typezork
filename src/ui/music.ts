@@ -2,7 +2,8 @@ import adventureUrl from './audio/adventure.m4a';
 import adventureMetalUrl from './audio/adventure_metal.m4a';
 
 /** Played in this order, then round again. */
-const TRACKS = [adventureUrl, adventureMetalUrl];
+// const TRACKS = [adventureUrl, adventureMetalUrl];
+const TRACKS = [adventureMetalUrl];
 
 const VOLUME = 0.35;
 const FADE_MS = 800;
